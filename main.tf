@@ -1,3 +1,14 @@
+
+resource "azurerm_resource_group" "my_rg" {
+  name     = "my-first-resource-group"
+  location = "Central India"
+
+  tags = {
+    Environment = "Development"
+    Project     = "Terraform-Practice"
+  }
+
+}
 terraform{
     required_providers{
         azurerm={
@@ -13,4 +24,3 @@ provider "azurrm" {
 resource "azurerm_resource_group" "rg1"{
     name="manoj"
     location="eastus"
-}
