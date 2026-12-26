@@ -29,3 +29,4 @@ resource "azurerm_resource_group" "rg2"{
     name="manoj2"
     location="eastus"
 }
+
